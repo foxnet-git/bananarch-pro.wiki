@@ -1,5 +1,8 @@
-| Left-Aligned  | Center Aligned  | Right Aligned |
-| :---------------------------------------------: |
-| col 3 is      | some wordy text | $1600 |
-| col 2 is      | centered        |   $12 |
-| zebra stripes | are neat        |    $1 |
+| Start  | Size   | Usage                                      |
+| :----- | :----- | :----------------------------------------- | 
+| 0      | 8KB    | Unused, available for partition table etc. | 
+| 8      | 24KB   | Initial SPL loader                         | 
+| 32     | 512KB  | u-boot                                     | 
+| 544    | 128KB  | environment                                | 
+| 672    | 352KB  | reserved                                   | 
+| 1024   | ...    | Free for partitions                        | 
